@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Endangered Languages Particle System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.2/p5.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Endangered Languages of the China Region</h1>
+    <p class="subtitle">Drag the slider to witness the future of languages</p>
+  </header>
+
+  <div id="container">
+    <div id="infoContainer">
+      <div id="info">
+        <strong>Language Information</strong>
+        <div id="detail">
+            <p>Click on a language particle to see details.</p>
+            <hr>
+            <p><b>Legend:</b></p>
+            <ul class="legend">
+                <li><span class="dot red"></span> Critically Endangered</li>
+                <li><span class="dot orange"></span> Severely/Definitely Endangered</li>
+                <li><span class="dot yellow"></span> Vulnerable</li>
+                <li><span class="dot gray"></span> Extinct (Predicted)</li>
+            </ul>
+        </div>
+      </div>
+
+      <div id="controls">
+        <label for="yearSlider">Year: </label>
+        <span id="yearValue">2024</span><br>
+        <input type="range" id="yearSlider" min="2024" max="2300" value="2024" step="1">
+      </div>
+    </div>
+
+    <div id="canvasContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
